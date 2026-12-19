@@ -131,6 +131,10 @@ Patch0:         %{_patch_src}/sched/0001-bore-cachy.patch
 Patch1:         %{_patch_src}/misc/dkms-clang.patch
 %endif
 
+# Fedora downstream patch: also accept modules signed with a key enrolled in the UEFI db
+# https://github.com/CachyOS/copr-linux-cachyos/issues/101
+Patch2:         0001-KEYS-Make-use-of-platform-keyring-for-module-signatu.patch
+
 %if %{_build_nv}
 Patch10:        %{_patch_src}/misc/nvidia/0001-Enable-atomic-kernel-modesetting-by-default.patch
 %endif
